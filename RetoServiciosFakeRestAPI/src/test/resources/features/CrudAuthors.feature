@@ -1,6 +1,6 @@
 Feature: Crud de Authors
 
-  Scenario: Crear, consultar, actualizar y eliminar un autor
+  Scenario: Crear y consultar un autor
     Given que el usuario esta registrado en el sistema
     When el usuario crea un nuevo autor en "/api/v1/Authors" con los  siguientes datos:
       | id  | idBook | firstName | lastName  |
