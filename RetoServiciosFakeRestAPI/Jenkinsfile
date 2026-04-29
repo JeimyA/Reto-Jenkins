@@ -6,18 +6,12 @@ def jsonParse(def json) {
 
 pipeline {
     agent any
-    environment {
-        appName = "variable"
-        GRADLE_HOME = tool 'Gradle'
-    }
 
     stages {
         stage('Build') {
             steps {
                 echo 'ejecutando el proyecto'
-                script {
-                    bat 'cd RetoServiciosFakeRestAPI && gradlew clean build'
-                }
+                bat 'cd RetoServiciosFakeRestAPI && gradlew clean build'
             }
         }
     }
