@@ -16,7 +16,7 @@ pipeline {
             steps {
                 echo 'ejecutando el proyecto'
                 script {
-                    bat "${GRADLE_HOME}\\gradle build"
+                    bat 'cd RetoServiciosFakeRestAPI && gradlew clean build'
                 }
             }
         }
